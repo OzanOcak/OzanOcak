@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Ozan
+# 👋 Hi, I'm Ozan Ocak
 
 I build full‑stack applications that run in production.
 
