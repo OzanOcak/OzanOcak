@@ -9,7 +9,7 @@ I build full‑stack applications that run in production.
 ### 🌐 [Full‑Stack Blog Platform](https://oocak.com)
 
 Authentication · Comments · Likes · Admin panel · Role‑based access  
-**Live over  1.5 years** · 1500+ visitors
+**Live over  1.5 years** · 1800+ visitors
 
 > Next.js React · Node.js · PostgreSQL · JWT · Axios · Zustand · React Query · OAuth · TOTP · Docker · Raspberry Pi
 
